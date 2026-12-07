@@ -120,7 +120,7 @@ Test you want? The [Wasmer docs will show you how](https://docs.wasmer.io/ecosys
 
 Wasmer has an amazing community developers and contributors. Welcome, please join us! 👋
 
-### Channels
+### Channels to follow
 
 - [Slack](https://slack.wasmer.io/)
 - [Twitter](https://twitter.com/wasmerio)
